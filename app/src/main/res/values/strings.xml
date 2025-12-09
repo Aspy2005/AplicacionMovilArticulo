@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SQLPractica</string>
+
+    <string name="txtcodigo">Codigo</string>
+    <string name="txtdescripcion">Descripcion</string>
+    <string name="txtprecio">Precio</string>
+
+    <string name="ivproducto">Imagen"</string>
+    <string name="btncamara">Tomar Foto"</string>
+
+    <string name="btnregistrar">Registrar Producto</string>
+    <string name="btnbuscar">Buscar Producto</string>
+    <string name="btneditar">Editar Producto</string>
+    <string name="btneliminar">Eliminar Producto</string>
+    <string name="btnlistaproducto">Lista de Productos</string>
+</resources>
